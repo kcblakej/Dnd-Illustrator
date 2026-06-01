@@ -1,4 +1,4 @@
-# DnD Listener
+# D&D Illustrator
 
 A constantly-listening AI tool that generates images on the fly during Dungeons & Dragons sessions to illustrate the story as it unfolds. Audio or game events are captured, sent to a cloud backend, and rendered in a live viewer that players and the DM can watch together.
 
