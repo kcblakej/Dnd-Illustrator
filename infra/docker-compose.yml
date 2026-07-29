@@ -6,13 +6,6 @@ services:
     env_file:
       - ../server/.env
 
-  client:
-    build: ../client
-    env_file:
-      - ../client/.env
-    depends_on:
-      - server
-
   viewer:
     build: ../viewer
     ports:
